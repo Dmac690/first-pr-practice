@@ -1,6 +1,6 @@
 # first-pr-practice
 
-A tiny greeting script. Wecome to the demo!
+A tiny greeting script. Welcome to the demo!
 
 ## Usage
 
